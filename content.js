@@ -77,6 +77,7 @@ const CONTENT = {
     "When something good happens, you're the one I want to tell first. And when I'm tired, talking to you makes my day lighter.",
     "Now I'll be direct, Kya. I like you, and I want to court you. That is my purpose for making this.",
     "I want to take care of you, listen to you, understand you, and make you feel loved, on your good days and on your hard days too.",
+    "I know our situation is really hard right now, especially with your anak. I understand that they come first. But I'm choosing this with my whole heart, and I'll be responsible and accountable for that choice, whatever you decide.",
     "I'm ready to commit to you, even if a lot of problems come our way. I want you to be my partner, my teammate.",
     "And if those problems get heavy for the two of us, you're the only one I want beside me.",
     "Someday, I want us to look back at these pictures together, and still be side by side.",
