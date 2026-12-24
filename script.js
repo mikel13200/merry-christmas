@@ -358,7 +358,7 @@ if (CONTENT.messageLink) {
   $("a", reply).href = CONTENT.messageLink;
   $("a", reply).hidden = false;
 }
-
+  
 $(".note").hidden = !CONTENT.emailKey;
 
 function answer(choice, text) {
