@@ -70,7 +70,7 @@ const CONTENT = {
 
   // Ang sulat sa katapusan. Usa ka paragraph kada linya.
   letter: [
-    "Thank you for your time, always. I appreciate all of it, the matching outfits, the rooftops, the late nights.",
+    "Thank you for your time, always. I appreciate all of it, the matching outfits, the tambay, the late nights.",
     "I'm so happy that I met you. I've learned a lot and realized so many things while being with you.",
     "I kept our pictures, starting from September. When I look at them, I smile, because I remember how happy I was with you.",
     "You make simple days feel special. Even when we're not doing anything, being with you is already enough for me.",
